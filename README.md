@@ -36,13 +36,6 @@ I view Artificial Intelligence as a transformation of the engineering craft. My 
 
 ---
 
-## 📈 GitHub Stats & Contributions
-
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=omerfarukdemiral&layout=compact&theme=vision-friendly-dark) | ![Stats](https://github-readme-stats.vercel.app/api/stats/?username=omerfarukdemiral&show_icons=true&theme=vision-friendly-dark) |
-| :--- | :--- |x
-
----
-
 ## 🌐 Connect with Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/omer-faruk-demiral/)
